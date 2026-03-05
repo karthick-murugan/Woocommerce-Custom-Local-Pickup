@@ -1,0 +1,47 @@
+#local_pickup_details {
+    margin-top: 20px; /* Adjust as needed */
+    padding: 20px;
+    border: 1px solid #e5e5e5;
+    background-color: #f9f9f9;
+}
+
+#local_pickup_details .inside {
+    margin-top: 10px;
+}
+
+#local_pickup_details p {
+    margin-bottom: 10px;
+}
+
+#local_pickup_details label {
+    display: inline-block;
+    width: 150px; /* Adjust width based on your label length */
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+#local_pickup_details input[type="text"] {
+    width: calc(100% - 170px); /* Adjust based on label width and margin */
+    padding: 5px;
+    font-size: 14px;
+}
+
+#local_pickup_details .postbox-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+#local_pickup_details .handle-actions {
+    display: flex;
+    align-items: center;
+}
+
+#local_pickup_details .handle-actions button {
+    margin-left: 5px;
+}
+
+#local_pickup_details .handlediv {
+    margin-left: auto;
+}
