@@ -18,7 +18,7 @@ Order confirmation page (Thank You page)
 
 Admin order details page
 
-Seamless integration with WooCommerce checkout
+Seamless integration with WooCommerce checkout.
 
 # 🛠️ Use Case
 
